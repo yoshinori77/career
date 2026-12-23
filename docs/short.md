@@ -43,19 +43,19 @@ BigQuery・Snowflake・dbt・Dataformを用いたデータ基盤の立ち上げ�
 
 ### 2024/8 - 現在：フリーランス（データエンジニア）
 
-#### SaaS事業：データ統合・AI分析・業務ダッシュボード
+#### 2026/6 - 2026/11（終了）｜SaaS事業：データ統合・AI分析・業務ダッシュボード
 
 - **データ基盤**：CRM・通話・GitHub情報をSnowflake・dbtで分析用に整備。MySQL CDCの取込・重複・鮮度・再処理を考慮した基盤開発に対応
 - **LLM・データ分析**：Cortex LLMによる通話・メール分析、Claude APIのtool useとCortex Analystを連携した自然言語での質問・SQL生成・結果説明を実装
 - **RAG・営業支援**：Vertex AI Embeddings・Firestoreベクトル検索による社内ナレッジRAG、Geminiの検索グラウンディングとClaudeによる企業リサーチ・個社向け文案生成を整備
 - **可視化**：Snowflake App Runtime、Next.js・React・TypeScriptで営業KPI、PRレビュー待ち・所要時間、不具合の集中領域を可視化する画面・APIを開発・改善
 
-#### 出版DX：基盤立ち上げ・データ活用
+#### 2024/2 - 現在｜出版DX（独立前から参画）：基盤立ち上げ・データ活用
 
 - **取込・前処理**：DB・CSV→GCS→Parquet→BigQueryのETL、Cloud Runのスキーマ変化対応、処理済みファイル管理による再読込防止を設計・実装
 - **モデリング・活用**：Dataformのスタースキーマ、メタデータ・E-R図・設計書を整備。Looker Studioの売上可視化、Streamlit業務アプリ、100人以上が使う社内ツールの開発・運用を担当
 
-#### 物流DX：基盤移行・パイプライン改善
+#### 2024/10 - 現在｜物流DX：基盤移行・パイプライン改善
 
 - **移行・変換**：RDS→QuickSightの直接接続からSnowflake＋dbt経由へ移行。データ連携・変換、Terraform・AWSの基盤改善、ダッシュボード改善を担当
 - **性能・品質**：CSV連携をIcebergで再構築し、ロードを省略して処理時間を約90%削減。dbtテスト拡充・保守性向上の方針を整理
