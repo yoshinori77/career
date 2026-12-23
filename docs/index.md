@@ -66,7 +66,7 @@ AI領域では、実務でレコメンド・推論API・MLOpsに加え、LLM API
 
 ### 2024/8 - 現在：フリーランス（データエンジニア）
 
-#### SaaS事業のデータ・AI活用基盤：データ統合・生成AI分析・業務ダッシュボード
+#### 2026/6 - 2026/11（終了）｜SaaS事業のデータ・AI活用基盤
 
 **プロジェクト概要**：データ統合、LLM API・RAGによる分析と営業支援、業務ダッシュボードをつなぐ基盤の構築・運用改善。
 
@@ -81,7 +81,7 @@ AI領域では、実務でレコメンド・推論API・MLOpsに加え、LLM API
 
 **技術・機能**：Python、SQL、dbt、Claude API（tool use）、Gemini API、Vertex AI Embeddings、Firestoreベクトル検索、Snowflake（Cortex LLM／Cortex Analyst／Semantic View／App Runtime）、AWS DMS、S3、HubSpot API、Zoom API、GitHub API、Next.js、React、TypeScript、Node.js、Snowflake Node.js SDK、Recharts、Slack API、Google Cloud、Terraform、GitHub Actions
 
-#### 出版のDX案件：データ基盤の立ち上げ・売上可視化
+#### 2024/2 - 現在｜出版DX（独立前から参画）：データ基盤の立ち上げ・売上可視化
 
 **担当範囲**：データ基盤の立ち上げ、取込・前処理と分析用モデルの設計実装、BI・業務アプリ、運用設計・ドキュメント整備。
 
@@ -93,7 +93,7 @@ AI領域では、実務でレコメンド・推論API・MLOpsに加え、LLM API
 
 **技術**：Python、SQL、BigQuery、Dataform、Cloud Run、Cloud Storage、Looker Studio、Streamlit
 
-#### 物流のDX案件：Snowflake・dbtへの移行とパイプライン改善
+#### 2024/10 - 現在｜物流DX：Snowflake・dbtへの移行とパイプライン改善
 
 **担当範囲**：既存構成の見直し、移行方式の検討、データ連携・変換の実装、基盤管理、ダッシュボード改善。
 
